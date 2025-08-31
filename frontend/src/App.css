@@ -1,0 +1,145 @@
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-bottom: 25px;
+  color: #333;
+  text-align: center;
+}
+.head{
+  color: #0c4684;
+}
+
+form {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+}
+input:focus::placeholder,
+textarea:focus::placeholder {
+  color: #bbb;
+  transition: 0.3s;
+}
+textarea{
+  resize: none;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #a8eb97;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+  outline: none;
+}
+#nameid{
+  font-size: small;
+  font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+button {
+  padding: 12px 25px;  
+  cursor: pointer;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(90deg, #1d6cc0, #45a049);
+  color: white;
+  font-size: 14px;   
+  font-weight: bold;
+  transition: 0.3s;
+  width: auto;       
+  display: inline-block;
+  align-self: center;
+}
+
+
+button:hover {
+  background: linear-gradient(90deg, #42b0b0, #4CAF50);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+p.message {
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: center;
+  color: #04214a;
+  transition: 0.3s;
+}
+
+.feedback-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-table th,
+.feedback-table td {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.feedback-table th {
+  background-color: #2baeb2;
+  color: white;
+  font-weight: 600;
+}
+
+.feedback-table tr:nth-child(even) {
+  background-color: #f6f6f6;
+}
+
+.feedback-table tr:hover {
+  background-color: #e8f5e9;
+  transition: 0.3s;
+}
+
+.feedback-table td {
+  color: #555;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+
+input:invalid:focus,
+textarea:invalid:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(231, 76, 60, 0.5);
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+
+  input, textarea, button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .feedback-table th,
+  .feedback-table td {
+    padding: 8px 10px;
+  }
+}
