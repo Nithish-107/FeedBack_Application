@@ -1,0 +1,26 @@
+# ------------------------
+# Python (Backend ignores)
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environment
+myenv/
+venv/
+.env/
+
+# ------------------------
+# Node.js / React (Frontend ignores)
+# ------------------------
+frontend/node_modules/
+frontend/build/
+
+# ------------------------
+# VS Code + Logs
+# ------------------------
+.vscode/
+*.log
